@@ -1,4 +1,4 @@
-# NHL 07 - XBE Recomp
+# XBE Hockey 07 - Xbox Static Recompilation
 
 An unofficial native PC port of the original Xbox version of NHL 07 NTSC USA version, with extended graphics options and other enhancements.
 
@@ -19,7 +19,7 @@ This port was created using the [Xbox XBE Recomp](https://github.com/TGP482/Xbox
 - **Monitor** - Picks the monitor the game shows on, for Fullscreen and Borderless (and where Windowed opens). Lists every connected monitor by its Windows number and desktop resolution.
 - **Display Mode** - Switch between Fullscreen, Borderless and Windowed.
 - **Resolution** - Defaults to your desktop resolution, replacing the original 640x480 resolution.
-- **Aspect Ratio**  - switch between 4:3 or stretched to monitor width. No proper widescreen at this time.
+**Aspect Ratio**  - switch between 4:3 or stretched to monitor width. CROP allows a zoom option to full screen but cuts off top and bottom. Done in 25% increments up to 100%.
 - **Render Resolution** - Renders the game at 20% to 200% of the output resolution, allowing supersampling or downscaling independent of the window size.
 - **V-Sync** - Reduces screen tearing.
 - **HDR Output** - Enables HDR10 output on displays with Windows HDR turned on, detected automatically. Highlights extend up to the display's peak brightness.
@@ -68,7 +68,7 @@ git clone https://github.com/TGP482/XboxXBE-Recomp
 xcopy XboxXBE-Recomp\templates\game NHL07 /E /I /H
 xcopy XboxXBE-Recomp NHL07\sdk /E /I /H
 
-### 2. Copy NHL 07 Recipe Files
+### 2. Copy NHL 07 Xbox Files
 
 Copy zipped files from github to C:\recomp\NHL07\ or whichever directory you chose to use in Step 1.
 
@@ -86,7 +86,7 @@ The high detail mod from NHL 08 and 09 PC works on 06 and 07! Copy IMPBig.exe an
 This replaces stock game player models with existing higher detail models used during instant replays and goal celebrations with no noticeable hit to performance.
 
 Exit Game shortcut: Hold Back + Start for 3 seconds to automatically exit the game
-
+Settings menu: F10, or hold Back + Y for 1 second to show/hide
 ## Credits
 
 - [Xbox XBE Recomp](https://github.com/TGP482/XboxXBE-Recomp), the recompiler and runtime this is built on.
